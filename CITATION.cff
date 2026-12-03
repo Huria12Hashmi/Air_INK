@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this model or pipeline, please cite it as below."
+title: "AirInk: genome-scale design of a cyanobacterial cascade coupling air bioremediation to dual-colour pigment biosynthesis"
+authors:
+  - given-names: "Huria"
+    family-names: "TODO-ADD-SURNAME"
+repository-code: "https://github.com/YOUR-USERNAME/AirInk"
+license: MIT
+date-released: "2026-10-24"

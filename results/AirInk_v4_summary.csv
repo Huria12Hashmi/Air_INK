@@ -1,0 +1,7 @@
+quantity,value,units
+Growth rate,0.07891,1/h
+Orange (beta-carotene) max flux,0.0925,mmol/gDW/h
+Black (eumelanin tetramer) max flux,0.1156,mmol/gDW/h
+Black (pyomelanin tetramer) max flux,0.1156,mmol/gDW/h
+VOC removal (Marinobacter),38.1,% at 4h residence
+Sulfur removal (surrogate k),86.5,% at 4h residence

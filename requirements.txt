@@ -1,0 +1,6 @@
+cobra
+memote
+python-libsbml
+pandas
+numpy
+matplotlib
