@@ -113,5 +113,5 @@ Tools: COBRApy, MEMOTE, RDKit, ColabFold, DynaMut2, KEGG, BiGG, NCBI GenBank. I 
 
 ## Contact
 
-Huria · BS Biotechnology, BBS-UTech, Khairpur Mirs, Sindh, Pakistan · YOUR-EMAIL
+Huria · BS Biotechnology, Begum Nusrat Bhutto Women University, Sukkur, Sindh, Pakistan · hashmihuriaraheel@gmail.com
 "# AirInk" 
