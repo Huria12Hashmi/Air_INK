@@ -1,6 +1,6 @@
 # AirInk
 
-**Can polluted air become ink?** This repository holds the computational design of a three-layer biological air-treatment cascade whose last stage turns CO₂ and light into two pigments, orange (β-carotene) and black (melanin), from a single engineered cyanobacterium.
+**Can polluted air become ink?** This repository holds the design of a three-layer biological air-treatment cascade, with genome-scale metabolic modelling of the final layer: an engineered cyanobacterium that turns CO₂ and light into two pigments, orange (β-carotene) and black (melanin). Layers 1 and 2 are represented only by literature rate constants.
 
 Everything here is a model-based prediction. I did the whole project without wet-lab access, so the evidence is the model itself, how carefully it was checked, and how openly its mistakes are documented.
 
@@ -115,5 +115,4 @@ Tools: COBRApy, MEMOTE, RDKit, ColabFold, DynaMut2, KEGG, BiGG, NCBI GenBank. I 
 ## Contact
 
 Huria · BS Biotechnology, Begum Nusrat Bhutto Women University, Sukkur, Sindh, Pakistan · hashmihuriaraheel@gmail.com
-"# AirInk" https://github.com/Huria12Hashmi/Air_INK
 
