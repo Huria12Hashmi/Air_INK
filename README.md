@@ -4,11 +4,12 @@
 
 Everything here is a model-based prediction. I did the whole project without wet-lab access, so the evidence is the model itself, how carefully it was checked, and how openly its mistakes are documented.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/AirInk/blob/main/notebooks/AirInk_pipeline.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Huria12Hashmi/Air_INK/blob/main/notebooks/AirInk_pipeline.ipynb)
 ![MEMOTE](https://img.shields.io/badge/MEMOTE-77.5%25-green)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 ## The idea
+
 
 Air pollution is a mixture, so one organism can't clean it. The design gives each organism the part of the job it is good at:
 
